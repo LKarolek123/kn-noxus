@@ -1,2 +1,2 @@
-Oficjalna strona koła naukowego KN Noxus:
+ (Old version of Student Research Group's website)
 https://kn-noxus.vercel.app/
